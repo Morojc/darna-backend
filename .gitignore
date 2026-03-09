@@ -1,0 +1,38 @@
+# Gradle
+.gradle/
+build/
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# VS Code
+.vscode/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Firebase credentials
+firebase-service-account.json
+
+# File uploads
+uploads/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+logs/
