@@ -36,3 +36,32 @@ uploads/
 # Logs
 *.log
 logs/
+
+# Dolt database files (added by bd init)
+.dolt/
+*.db
+
+# Node modules
+node_modules/
+bun.lockb
+bun.lock
+
+# Bun
+bun.lockb
+bun.lock
+
+# Mulch
+bun.lockb
+bun.lock
+
+# Overstory
+overstory.lockb
+overstory.lock
+
+# Overstory
+overstory.lockb
+overstory.lock
+
+# Overstory
+overstory.lockb
+overstory.lock
